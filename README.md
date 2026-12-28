@@ -1,3 +1,11 @@
+# 춤추는 아미야 바탕화면 위젯
+
+바탕화면에서 아미야가 춤추는 Windows용 위젯입니다.
+
+**[최신 버전 다운로드](https://github.com/Ryokan-dev/miyamiya/releases/latest)** (zip을 받아 압축을 풀고 `AmiyaWidget.exe`를 실행하세요)
+
+---
+
 ## 면책조항 및 저작권 안내 (Disclaimer & Copyright)
 
 본 프로젝트는 《명일방주(Arknights)》의 비영리 팬메이드 2차 창작 프로젝트로, 어떠한 상업적 목적도 가지고 있지 않습니다.
